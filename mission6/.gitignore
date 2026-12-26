@@ -1,0 +1,10 @@
+build/
+__pycache__/
+*.vvp
+*.o
+*.elf
+*.bin
+*.cpio
+*.dtb
+Image
+obj_dir/

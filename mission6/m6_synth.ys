@@ -1,0 +1,4 @@
+read_verilog m6_math.v m6_lane.v m6_csr.v m6_rvc.v m6_mmu.v m6_rv32.v m6_soc.v
+synth -top m6_soc -noabc
+check -assert
+stat

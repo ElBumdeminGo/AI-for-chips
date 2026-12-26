@@ -1,0 +1,7 @@
+PASS m6_csr 274 checks
+PASS m6_mmu 207 checks, 4 PTE updates
+PASS split instruction fault, noncontiguous fetch, read-only store and supervisor load
+PASS m6_rvc: 65536 halfwords, 28823 legal including 362 hints, 20329 unsupported compressed, 16384 non-compressed sentinels
+PASS seed=42 retired=951 store_bytes=372 cycles(width=1,2,4)=[952, 569, 390]
+PASS seed=101 retired=945 store_bytes=391 cycles(width=1,2,4)=[946, 568, 395]
+PASS seed=2026 retired=954 store_bytes=354 cycles(width=1,2,4)=[955, 566, 383]

@@ -1,0 +1,19 @@
+TRAP cycle=18 priv=3 pc=8000007c cause=2 tval=3b051073 satp=00000000
+BANNER width=4 cycles=115875 retired=346374 user=0 ecalls=0 mtimer=0 stimer=0 traps=1 stalls=0 walks=0 fills=0 ad=0 vm=0 user_vm=0 roots=0 faults=0 u_exec=0 u_load=0 u_store=0 banner=115875 first_user=0 login=0 shell=0 n1=17592 n2=8020 n3=48306 n4=41956 pc=801206d4 priv=3 satp=00000000
+TRAP cycle=1332412 priv=3 pc=80122a10 cause=80000007 tval=00000000 satp=00000000
+TRAP cycle=1493233 priv=3 pc=8006f46c cause=80000007 tval=00000000 satp=00000000
+TRAP cycle=1654113 priv=3 pc=801606ac cause=80000007 tval=00000000 satp=00000000
+TRAP cycle=1814993 priv=3 pc=8007e5bc cause=80000007 tval=00000000 satp=00000000
+TRAP cycle=1975873 priv=3 pc=8015db80 cause=80000007 tval=00000000 satp=00000000
+TRAP cycle=2136753 priv=3 pc=8003026c cause=80000007 tval=00000000 satp=00000000
+TRAP cycle=2411617 priv=3 pc=800ce318 cause=80000007 tval=00000000 satp=00000000
+TRAP cycle=2571617 priv=3 pc=8009ad44 cause=80000007 tval=00000000 satp=00000000
+TRAP cycle=2731617 priv=3 pc=80162a30 cause=80000007 tval=00000000 satp=00000000
+TRAP cycle=2891617 priv=3 pc=80161428 cause=80000007 tval=00000000 satp=00000000
+TRAP cycle=3052276 priv=3 pc=8006de88 cause=80000007 tval=00000000 satp=00000000
+TRAP cycle=3211643 priv=3 pc=8005aafc cause=80000007 tval=00000000 satp=00000000
+PROGRESS width=4 cycles=10000000 retired=29915412 user=152632 ecalls=34 mtimer=54 stimer=0 traps=89 stalls=0 walks=0 fills=0 ad=0 vm=0 user_vm=0 roots=0 faults=0 u_exec=0 u_load=0 u_store=0 banner=115875 first_user=9582756 login=0 shell=0 n1=1812971 n2=1566493 n3=1512333 n4=5108114 pc=8016d8d8 priv=3 satp=00000000
+LOGIN width=4 cycles=16813924 retired=49139437 user=877227 ecalls=587 mtimer=97 stimer=0 traps=685 stalls=0 walks=0 fills=0 ad=0 vm=0 user_vm=0 roots=0 faults=0 u_exec=0 u_load=0 u_store=0 banner=115875 first_user=9582756 login=16813924 shell=0 n1=3638706 n2=2312044 n3=2573313 n4=8289176 pc=8011c870 priv=3 satp=00000000
+SHELL width=4 cycles=18734382 retired=53977438 user=1195584 ecalls=841 mtimer=109 stimer=0 traps=951 stalls=0 walks=0 fills=0 ad=0 vm=0 user_vm=0 roots=0 faults=0 u_exec=0 u_load=0 u_store=0 banner=115875 first_user=9582756 login=16813924 shell=18734382 n1=4314001 n2=2556213 n3=2901857 n4=8961360 pc=8011c870 priv=3 satp=00000000
+PROGRESS width=4 cycles=20000000 retired=56940711 user=1231563 ecalls=956 mtimer=116 stimer=0 traps=1073 stalls=0 walks=0 fills=0 ad=0 vm=0 user_vm=0 roots=0 faults=0 u_exec=0 u_load=0 u_store=0 banner=115875 first_user=9582756 login=16813924 shell=18734382 n1=4839447 n2=2704727 n3=3127202 n4=9327551 pc=8011ed30 priv=3 satp=00000000
+PASS width=4 cycles=20654171 retired=58305098 user=1252067 ecalls=973 mtimer=121 stimer=0 traps=1095 stalls=0 walks=0 fills=0 ad=0 vm=0 user_vm=0 roots=0 faults=0 u_exec=0 u_load=0 u_store=0 banner=115875 first_user=9582756 login=16813924 shell=18734382 n1=5160010 n2=2786680 n3=3253816 n4=9452570 pc=8011c870 priv=3 satp=00000000
