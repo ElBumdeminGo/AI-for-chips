@@ -1,5 +1,7 @@
 # AI for chips
 
+**[Mission 5 · Linux on RISC-V](mission5/)** — [CPU RTL](mission5/m5_rv32.v) · [Linux 6.1.14 NOMMU boot log](mission5/uart2.txt) · [35.03% higher simulated throughput from reset through a shell command, dual issue vs single issue](mission5/m5_results.md)
+
 **[Mission 4 · Kernel, SIMD and floating point](mission4/)** — [Top-level Verilog](mission4/m4_cpu.v) · [Boot kernel](mission4/m4_kernel.S) · [Simulation results](mission4/m4_results.md)
 
 **[Mission 3 · Dual-issue CPU](mission3/)** — [Top-level Verilog](mission3/m3_cpu.v) · [Architecture](mission3/m3_design.md) · [Simulation results](mission3/m3_results.md)
