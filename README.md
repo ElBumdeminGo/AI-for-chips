@@ -1,5 +1,7 @@
 # AI for chips
 
+**[Mission 6 · Linux with Sv32 virtual memory](mission6/)** — [CPU RTL](mission6/m6_rv32.v) · [MMU](mission6/m6_mmu.v) · [Linux process isolation log](mission6/mmu_uart.txt) · [90.91% higher simulated throughput than Mission 5 on the same NOMMU boot and shell command](mission6/m6_results.md)
+
 **[Mission 5 · Linux on RISC-V](mission5/)** — [CPU RTL](mission5/m5_rv32.v) · [Linux 6.1.14 NOMMU boot log](mission5/uart2.txt) · [35.03% higher simulated throughput from reset through a shell command, dual issue vs single issue](mission5/m5_results.md)
 
 **[Mission 4 · Kernel, SIMD and floating point](mission4/)** — [Top-level Verilog](mission4/m4_cpu.v) · [Boot kernel](mission4/m4_kernel.S) · [Simulation results](mission4/m4_results.md)
