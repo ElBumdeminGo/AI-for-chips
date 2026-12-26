@@ -1,0 +1,12 @@
+TRAP cycle=25 pc=8000007c instruction=3b051073 cause=2 tval=3b051073
+BANNER width=2 cycles=215664 retired=346374 pairs=130711 user=0 ecalls=0 timer_irqs=0 exceptions=1 banner=215664 first_user=0 login=0 shell=0 pc=801206d4
+PROGRESS width=2 cycles=5000000 retired=7720344 pairs=2720362 user=0 ecalls=0 timer_irqs=17 exceptions=1 banner=215664 first_user=0 login=0 shell=0 pc=8002f9d8
+PROGRESS width=2 cycles=10000000 retired=16006403 pairs=6006453 user=0 ecalls=0 timer_irqs=49 exceptions=1 banner=215664 first_user=0 login=0 shell=0 pc=800e7964
+PROGRESS width=2 cycles=15000000 retired=23668177 pairs=8668258 user=0 ecalls=0 timer_irqs=80 exceptions=1 banner=215664 first_user=0 login=0 shell=0 pc=80165fec
+PROGRESS width=2 cycles=20000000 retired=30276625 pairs=10276771 user=152584 ecalls=34 timer_irqs=111 exceptions=1 banner=215664 first_user=18721138 login=0 shell=0 pc=8016d5fc
+PROGRESS width=2 cycles=25000000 retired=36473909 pairs=11474341 user=542861 ecalls=289 timer_irqs=142 exceptions=1 banner=215664 first_user=18721138 login=0 shell=0 pc=8016d8fc
+PROGRESS width=2 cycles=30000000 retired=42501390 pairs=12502038 user=665370 ecalls=473 timer_irqs=174 exceptions=1 banner=215664 first_user=18721138 login=0 shell=0 pc=8016d5cc
+LOGIN width=2 cycles=33670963 retired=47708653 pairs=14038475 user=877099 ecalls=587 timer_irqs=197 exceptions=1 banner=215664 first_user=18721138 login=33670963 shell=0 pc=8011c870
+PROGRESS width=2 cycles=35000000 retired=49626136 pairs=14626943 user=877962 ecalls=601 timer_irqs=205 exceptions=1 banner=215664 first_user=18721138 login=33670963 shell=0 pc=8016d60c
+SHELL width=2 cycles=37509986 retired=53047655 pairs=15538732 user=1194057 ecalls=841 timer_irqs=221 exceptions=1 banner=215664 first_user=18721138 login=33670963 shell=37509986 pc=8011c870
+PASS width=2 cycles=39431636 retired=55729309 pairs=16298880 user=1251463 ecalls=973 timer_irqs=233 exceptions=1 banner=215664 first_user=18721138 login=33670963 shell=37509986 pc=8011c870

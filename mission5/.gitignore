@@ -1,0 +1,9 @@
+/build/
+/obj_dir/
+__pycache__/
+*.vvp
+*.exe
+*.o
+Image
+board.dtb
+*.vcd

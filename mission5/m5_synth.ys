@@ -1,0 +1,5 @@
+read_verilog m5_lane.v m5_csr.v m5_math.v m5_rv32.v m5_soc.v m5_cpu.v
+hierarchy -top m5_cpu -check
+synth -top m5_cpu -noabc
+check -assert
+stat
