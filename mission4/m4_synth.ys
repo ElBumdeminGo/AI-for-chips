@@ -1,0 +1,5 @@
+read_verilog m4_cpu.v m4_cache.v m4_core.v m4_execute.v m4_fetch.v m4_math.v m4_stores.v m4_system.v m4_mmu.v m4_vector.v m4_fp.v m4_atomic.v
+hierarchy -check -top m4_cpu
+synth -top m4_cpu -noabc
+check -assert
+stat
