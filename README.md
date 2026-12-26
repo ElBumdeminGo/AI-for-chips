@@ -1,5 +1,7 @@
 # AI for chips
 
+**[Mission 3 · Dual-issue CPU](mission3/)** — [Top-level Verilog](mission3/m3_cpu.v) · [Architecture](mission3/m3_design.md) · [Simulation results](mission3/m3_results.md)
+
 Independent microarchitecture experiments for mobile processors. The design goal is **30% higher throughput**. This repository contains original register-transfer level (RTL) blocks, tests and performance models. The vendor chips are research targets. No vendor RTL, phone modifications or measured commercial-chip speedups are included.
 
 | Study | Hardware proposal | Main finding |
