@@ -1,0 +1,100 @@
+[    0.000000] Linux version 5.15.43 (bane9@bane9-1-2) (riscv32-buildroot-linux-gnu-gcc.br_real (Buildroot 2023.02.2) 11.4.0, GNU ld (GNU Binutils) 2.38) #11 Mon Aug 26 00:34:46 CEST 2024
+[    0.000000] OF: fdt: Ignoring memory range 0x80000000 - 0x80400000
+[    0.000000] Machine model: AI for chips M6
+[    0.000000] earlycon: uart8250 at MMIO 0x10000000 (options '')
+[    0.000000] printk: bootconsole [uart8250] enabled
+[    0.000000] Zone ranges:
+[    0.000000]   Normal   [mem 0x0000000080400000-0x0000000087ffffff]
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000080400000-0x0000000087ffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000080400000-0x0000000087ffffff]
+[    0.000000] SBI specification v0.1 detected
+[    0.000000] riscv: ISA extensions acim
+[    0.000000] riscv: ELF capabilities acim
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 31496
+[    0.000000] Kernel command line: earlycon=uart8250,mmio,0x10000000 console=ttyS0,115200 rdinit=/init
+[    0.000000] Dentry cache hash table entries: 16384 (order: 4, 65536 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 8192 (order: 3, 32768 bytes, linear)
+[    0.000000] mem auto-init: stack:off, heap alloc:off, heap free:off
+[    0.000000] Memory: 119656K/126976K available (2411K kernel code, 492K rwdata, 453K rodata, 2612K init, 200K bss, 7320K reserved, 0K cma-reserved)
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] riscv-intc: 32 local interrupts mapped
+[    0.000000] riscv_timer_init_dt: Registering clocksource cpuid [0] hartid [0]
+[    0.000000] clocksource: riscv_clocksource: mask: 0xffffffffffffffff max_cycles: 0x1d854df40, max_idle_ns: 3526361616960 ns
+[    0.000010] sched_clock: 64 bits at 1000kHz, resolution 1000ns, wraps every 2199023255500ns
+[    0.001955] Console: colour dummy device 80x25
+[    0.002520] Calibrating delay loop (skipped), value calculated using timer frequency.. 2.00 BogoMIPS (lpj=10000)
+[    0.003166] pid_max: default: 32768 minimum: 301
+[    0.004158] Mount-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[    0.004719] Mountpoint-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[    0.017838] ASID allocator using 9 bits (512 entries)
+[    0.020972] devtmpfs: initialized
+[    0.034151] random: get_random_u32 called from bucket_table_alloc.isra.0+0x74/0x1e4 with crng_init=0
+[    0.035724] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.036770] futex hash table entries: 256 (order: -1, 3072 bytes, linear)
+[    0.080042] clocksource: Switched to clocksource riscv_clocksource
+[    0.202976] workingset: timestamp_bits=30 max_order=15 bucket_order=0
+[    1.284784] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    1.325169] printk: console [ttyS0] disabled
+[    1.325772] 10000000.serial: ttyS0 at MMIO 0x10000000 (irq = 0, base_baud = 230400) is a 16550A
+[    1.326515] printk: console [ttyS0] enabled
+[    1.326515] printk: console [ttyS0] enabled
+[    1.327018] printk: bootconsole [uart8250] disabled
+[    1.327018] printk: bootconsole [uart8250] disabled
+[    4.253413] Unpacking initramfs...
+[    4.255864] Freeing initrd memory: 4K
+[    4.288974] Freeing unused kernel image (initmem) memory: 2612K
+[    4.289429] Kernel memory protection not selected by kernel config.
+[    4.289943] Run /init as init process
+[    4.295636] init[18]: unhandled signal 11 code 0x2 at 0x95b4c000 in init[f000+2000]
+[    4.296470] CPU: 0 PID: 18 Comm: init Not tainted 5.15.43 #11
+[    4.297003] Hardware name: AI for chips M6 (DT)
+[    4.297360] epc : 000101a6 ra : 00000000 sp : 9d9bdef0
+[    4.297809]  gp : c05d5ca0 tp : 00000000 t0 : 13579bdf
+[    4.298262]  t1 : 00000001 t2 : 00000001 s0 : 95b4c000
+[    4.298705]  s1 : 13579bdf a0 : 00000000 a1 : 00001000
+[    4.299153]  a2 : 00000001 a3 : 00000000 a4 : 00000000
+[    4.299584]  a5 : 00000000 a6 : 00000000 a7 : 000000e2
+[    4.300112]  s2 : 00000001 s3 : 00000011 s4 : 00000000
+[    4.300546]  s5 : 00000000 s6 : 00000000 s7 : 00000000
+[    4.300977]  s8 : 00000000 s9 : 00000000 s10: 00000000
+[    4.301408]  s11: 00000000 t3 : 00000000 t4 : 00000000
+[    4.301839]  t5 : 00000000 t6 : 00000000
+[    4.302184] status: 00000020 badaddr: 95b4c000 cause: 0000000f
+[    4.304733] init[19]: unhandled signal 11 code 0x1 at 0xc0400000 in init[f000+2000]
+[    4.305568] CPU: 0 PID: 19 Comm: init Not tainted 5.15.43 #11
+[    4.306101] Hardware name: AI for chips M6 (DT)
+[    4.306458] epc : 000101b0 ra : 00000000 sp : 9d9bdef0
+[    4.306907]  gp : c05d5ca0 tp : 00000000 t0 : c0400000
+[    4.307360]  t1 : 00000002 t2 : 00000000 s0 : 95b4c000
+[    4.307803]  s1 : 13579bdf a0 : 00000000 a1 : 00000000
+[    4.308245]  a2 : 00000000 a3 : 00000000 a4 : 00000000
+[    4.308676]  a5 : 00000000 a6 : 00000000 a7 : 000000dc
+[    4.309110]  s2 : 00000002 s3 : 00000012 s4 : 00000000
+[    4.309544]  s5 : 00000000 s6 : 00000000 s7 : 00000000
+M6 init online
+[    4.309975]  s8 : 00000000 s9 : 00000000 s10: 00000000
+[    4.310596]  s11: 00000000 t3 : 00000000 t4 : 00000000
+[    4.311027]  t5 : 00000000 t6 : 00000000
+[    4.311372] status: 00000020 badaddr: c0400000 cause: 0000000d
+[    4.313889] init[20]: unhandled signal 11 code 0x2 at 0x95b4c004
+[    4.314474] CPU: 0 PID: 20 Comm: init Not tainted 5.15.43 #11
+[    4.315006] Hardware name: AI for chips M6 (DT)
+[    4.315363] epc : 95b4c004 ra : 0001017a sp : 9d9bdef0
+[    4.315824]  gp : c05d5ca0 tp : 00000000 t0 : 13579bdf
+[    4.316277]  t1 : 00000002 t2 : 00000000 s0 : 95b4c000
+[    4.316719]  s1 : 13579bdf a0 : 00000000 a1 : 00000000
+[    4.317162]  a2 : 00000000 a3 : 00000000 a4 : 00000000
+[    4.317593]  a5 : 00000000 a6 : 00000000 a7 : 000000dc
+[    4.318027]  s2 : 00000003 s3 : 00000013 s4 : 00000000
+[    4.318461]  s5 : 00000000 s6 : 00000000 s7 : 00000000
+[    4.318892]  s8 : 00000000 s9 : 00000000 s10: 00000000
+[    4.319323]  s11: 00000000 t3 : 00000000 t4 : 00000000
+[    4.319754]  t5 : 00000000 t6 : 00000000
+[    4.320193] status: 00000020 badaddr: 95b4c004 cause: 0000000c
+PASS child private write isolated from parent
+PASS read-only store SIGSEGV
+PASS kernel-range load SIGSEGV
+PASS non-executable instruction fetch SIGSEGV
+M6_ISOLATION_PASS
