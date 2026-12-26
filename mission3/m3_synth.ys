@@ -1,0 +1,6 @@
+# Generic structural checks only. This expands memories into generic cells.
+read_verilog m3_execute.v m3_fetch.v m3_math.v m3_core.v m3_cache.v m3_stores.v m3_cpu.v
+hierarchy -check -top m3_cpu
+synth -top m3_cpu -noabc
+check -assert
+stat
